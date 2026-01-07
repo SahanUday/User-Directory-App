@@ -1,0 +1,15 @@
+[project]
+name = "User-Directory-App"
+version = "1.0.0"
+description = "Jac client application: my"
+entry-point = "src/app.jac"
+
+[dependencies.npm]
+jac-client-node = "1.0.3"
+"@tanstack/react-query" = "latest"
+
+[dependencies.npm.dev]
+"@jac-client/dev-deps" = "1.0.0"
+
+
+[plugins.client]
